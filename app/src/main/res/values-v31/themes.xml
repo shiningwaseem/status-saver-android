@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <style
+        name="Theme.StatusSaver"
+        parent="android:style/Theme.Material.NoActionBar">
+
+        <item name="android:fontFamily">
+            sans
+        </item>
+
+        <item name="android:windowNoTitle">
+            true
+        </item>
+
+        <item name="android:windowActionModeOverlay">
+            true
+        </item>
+
+        <item name="android:windowLightStatusBar">
+            false
+        </item>
+
+        <item name="android:statusBarColor">
+            @android:color/transparent
+        </item>
+
+        <item name="android:navigationBarColor">
+            @android:color/transparent
+        </item>
+
+        <item name="android:windowBackground">
+            @color/status_saver_splash_background
+        </item>
+
+    </style>
+
+
+    <style
+        name="Theme.StatusSaver.Starting"
+        parent="Theme.StatusSaver">
+
+        <!-- Exact Status Saver logo background -->
+
+        <item name="android:windowSplashScreenBackground">
+            @color/status_saver_splash_background
+        </item>
+
+
+        <!-- Tight official emblem -->
+
+        <item name="android:windowSplashScreenAnimatedIcon">
+            @drawable/status_saver_system_splash_icon
+        </item>
+
+
+        <!-- Do NOT place another grey/white circle behind icon -->
+
+        <item name="android:windowSplashScreenIconBackgroundColor">
+            @color/status_saver_splash_background
+        </item>
+
+
+        <item name="android:windowBackground">
+            @color/status_saver_splash_background
+        </item>
+
+
+        <item name="android:windowLightStatusBar">
+            false
+        </item>
+
+        <item name="android:statusBarColor">
+            @color/status_saver_splash_background
+        </item>
+
+        <item name="android:navigationBarColor">
+            @color/status_saver_splash_background
+        </item>
+
+    </style>
+
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        FileProvider ko sirf temporary Vault sharing
+        directory tak access hai.
+
+        private_vault/
+        private_vault_preview/
+
+        expose NAHI hote.
+    -->
+    <cache-path
+        name="vault_share_files"
+        path="private_vault_share/" />
+
+</paths>

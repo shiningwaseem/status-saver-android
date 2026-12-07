@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!-- =====================================================
+         NORMAL APPLICATION THEME
+    ====================================================== -->
+
+    <style
+        name="Theme.StatusSaver"
+        parent="android:style/Theme.Material.NoActionBar">
+
+        <item name="android:fontFamily">
+            sans
+        </item>
+
+        <item name="android:windowNoTitle">
+            true
+        </item>
+
+        <item name="android:windowActionModeOverlay">
+            true
+        </item>
+
+        <item name="android:windowLightStatusBar">
+            false
+        </item>
+
+        <item name="android:statusBarColor">
+            @android:color/transparent
+        </item>
+
+        <item name="android:navigationBarColor">
+            @android:color/transparent
+        </item>
+
+        <item name="android:windowBackground">
+            @color/status_saver_splash_background
+        </item>
+
+    </style>
+
+
+    <!-- =====================================================
+         STARTING / SPLASH THEME
+    ====================================================== -->
+
+    <style
+        name="Theme.StatusSaver.Starting"
+        parent="Theme.StatusSaver">
+
+        <item name="android:windowBackground">
+            @drawable/status_saver_splash
+        </item>
+
+        <item name="android:windowLightStatusBar">
+            false
+        </item>
+
+        <item name="android:statusBarColor">
+            @color/status_saver_splash_background
+        </item>
+
+        <item name="android:navigationBarColor">
+            @color/status_saver_splash_background
+        </item>
+
+    </style>
+
+</resources>
